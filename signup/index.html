@@ -2492,7 +2492,11 @@ function handleSignup(e) {
      is unchanged by the spans. */
   protectNoBreak(resultText);
   var lineBtn = document.getElementById('lineSendBtn');
-  if (lineBtn) lineBtn.href = 'https://line.me/R/oaMessage/@bvu5320i/?' + encodeURIComponent(resultText.textContent.trim());
+  /* 手機：開官方 LINE 並帶入報名資料；電腦：LINE 不支援帶入訊息，改開官方帳號加好友頁 */
+  var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  if (lineBtn) lineBtn.href = isMobile
+    ? 'https://line.me/R/oaMessage/@bvu5320i/?' + encodeURIComponent(resultText.textContent.trim())
+    : 'https://line.me/R/ti/p/@bvu5320i';
   var q = 'session=' + encodeURIComponent(COURSES[sessionIdx].selectText) + '&name=' + encodeURIComponent(name) +
     '&phone=' + encodeURIComponent(phone) + '&note=' + encodeURIComponent(note) + '&src=' + encodeURIComponent(new URLSearchParams(location.search).get('utm_source') || 'website');
   fetch(SIGNUP_URL, { method: 'POST', mode: 'no-cors', keepalive: true,
