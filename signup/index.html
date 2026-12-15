@@ -1345,6 +1345,9 @@
       .foot-line-btn{ display:none; }
       .result-warn{ display:none; }
       .line-send-btn{ display:none; }
+      .result.is-valid .result-warn{ display:block; background:#FFF6D9; border:2px solid var(--yellow); border-radius:12px; padding:10px 14px; margin-bottom:12px; font-weight:900; color:#6B5200; line-height:1.6; }
+      .result.is-valid .line-send-btn{ display:inline-flex; }
+      #copyBtn[hidden]{ display:none !important; }
       /* .nw spans are always in the DOM (see protectNoBreak below);
          nowrap itself only applies at <=480px, so crossing the
          breakpoint by resizing takes effect immediately and the
