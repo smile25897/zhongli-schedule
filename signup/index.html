@@ -1727,7 +1727,7 @@
       <section class="band-white" id="schedule" style="padding-top:36px;">
         <div class="wrap">
           <div class="sec-head">
-            <h2>五堂免費體驗課，<br class="m-br" />先選一堂看完整介紹</h2>
+            <h2><span id="courseCountWord">五</span>堂免費體驗課，<br class="m-br" />先選一堂看完整介紹</h2>
           </div>
           <div class="capsules" role="group" aria-label="選擇課程日期">
             <button type="button" data-cap="0" aria-pressed="true"><span class="cap-date">12/17（四<span class="rp">）</span></span><span class="cap-sub"><span class="cap-time">19:00</span>Codex AI 網站</span></button>
@@ -2445,7 +2445,7 @@ document.querySelectorAll('[data-seats-left]').forEach(function (el, i) {
   var now = Date.now();
   COURSES.forEach(function(c, i){
     if (new Date(c.target).getTime() + 60 * 60 * 1000 > now) return;
-    if (capsules[i]) capsules[i].hidden = true;
+    if (capsules[i]) { capsules[i].hidden = true; capsules[i].style.display = 'none'; }
     if (detailCards[i]) detailCards[i].setAttribute('hidden', '');
     if (sessionSelect && sessionSelect.options[i]) { sessionSelect.options[i].hidden = true; sessionSelect.options[i].disabled = true; }
     document.querySelectorAll('[data-book][data-idx="' + i + '"]').forEach(function(b){
@@ -2453,6 +2453,9 @@ document.querySelectorAll('[data-seats-left]').forEach(function (el, i) {
       card.hidden = true; card.style.display = 'none';
     });
   });
+  var left = COURSES.filter(function(c){ return new Date(c.target).getTime() + 60 * 60 * 1000 > now; }).length;
+  var w = document.getElementById('courseCountWord');
+  if (w && left > 0) w.textContent = '零一二三四五六七八九十'.charAt(left) || String(left);
 })();
 
 /* 報名資料送到後台（Google 試算表）並 LINE 通知主辦 */
