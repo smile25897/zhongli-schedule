@@ -1695,6 +1695,10 @@
       .pain-bridge{ font-weight:700; margin:0 0 14px; }
       .pain-cta{ display:inline-block; width:auto; }
       .quick-book{ display:none; }
+      .text-cta{ display:inline-block; font-weight:900; font-size:1.05rem; color:var(--green-deep); text-decoration:none; border-bottom:3px solid var(--yellow); padding:6px 0 2px; margin-top:6px; }
+      .text-cta:hover{ color:var(--ink); }
+      .hero-text-cta{ margin-top:18px; }
+      @media (max-width:600px){ .hero-text-cta{ display:none; } }
       @media (min-width:900px){ .pain-items{ grid-template-columns:repeat(3,1fr); } }
       @media (max-width:899px){
         #schedule .capsules button:nth-child(n){ flex:0 1 calc((100% - 12px) / 2) !important; }
@@ -1766,7 +1770,7 @@
           <div class="hero-row">
           <div class="hero-copy">
             <p class="lead"><span class="d-txt">想經營社群、做品牌，卻總卡在沒靈感、不會設計、做不出成品？<span class="lead-2">免費體驗課帶你從零開始，跟著講師一步步動手做，每堂帶走一個成品。</span></span><span class="m-txt">沒靈感、不會設計、做不出成品？<span class="lead-2">跟著講師一步步做，每堂帶走一個成品。</span></span></p>
-            <a class="btn btn-green hero-book-cta" href="#signup" id="heroBookCta">免費預約體驗課 →</a>
+            <a class="text-cta hero-text-cta" href="#signup" id="heroBookCta">免費預約體驗課 →</a>
           </div>
           <div class="hero-art" aria-hidden="false">
             <div class="blob" aria-hidden="true"></div>
@@ -1787,7 +1791,7 @@
             <li><span>AI 每次都要重新解釋需求</span><span>用起來總是不順手</span></li>
           </ul>
           <p class="pain-bridge">這四堂課，每堂 1 小時，跟著講師把一個成品做完、帶回家。</p>
-          <a class="btn btn-green pain-cta" href="#schedule">看四堂課與場次 ↓</a>
+          <a class="text-cta" href="#schedule">看四堂課與場次 ↓</a>
         </div>
       </section>
 
