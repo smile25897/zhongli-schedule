@@ -1689,9 +1689,10 @@
       .pain-band{ background:var(--cream); padding:28px 0 30px; border-bottom:2px solid var(--ink); }
       .pain-ttl{ font-size:clamp(1.3rem,3.2vw,1.8rem); color:var(--brown); line-height:1.4; margin:0 0 14px; }
       .pain-items{ list-style:none; margin:0 0 14px; padding:0; display:grid; gap:10px; }
-      .pain-items li{ position:relative; background:#fff; border:2px solid var(--ink); border-radius:14px; padding:12px 40px; font-weight:700; line-height:1.6; text-align:center; display:flex; flex-direction:column; justify-content:center; }
-      .pain-items li span{ display:block; white-space:nowrap; }
-      .pain-items li::before{ content:"✕"; position:absolute; left:14px; top:50%; transform:translateY(-50%); color:var(--coral-deep); font-weight:900; }
+      .pain-items li{ position:relative; background:#fff; border:2px solid var(--ink); border-radius:14px; padding:14px 16px; font-weight:700; line-height:1.6; text-align:center; display:flex; flex-direction:column; justify-content:center; }
+      .pain-items li b{ display:block; font-size:1.2rem; font-weight:900; color:var(--coral-deep); line-height:1.4; margin-bottom:2px; }
+      .pain-items li span{ display:block; font-size:.92rem; color:var(--brown-2); }
+      .pain-items li::before{ content:none; }
       .pain-bridge{ font-weight:700; margin:0 0 14px; }
       .pain-cta{ display:inline-block; width:auto; }
       .quick-book{ display:none; }
@@ -1786,9 +1787,9 @@
         <div class="wrap">
           <h2 class="pain-ttl">最花時間的，<br class="m-br" />是每個成品都要從空白開始</h2>
           <ul class="pain-items">
-            <li><span>Email、簡報每次都從空白頁開始</span><span>寫半天抓不到重點</span></li>
-            <li><span>貼文缺一張像樣的宣傳圖</span><span>自己做的封面總差一味</span></li>
-            <li><span>AI 每次都要重新解釋需求</span><span>用起來總是不順手</span></li>
+            <li><b>寫半天抓不到重點</b><span>Email、簡報每次都從空白頁開始</span></li>
+            <li><b>封面總差一味</b><span>貼文缺一張像樣的宣傳圖</span></li>
+            <li><b>AI 用起來不順手</b><span>每次都要重新解釋需求</span></li>
           </ul>
           <p class="pain-bridge">這四堂課，每堂 1 小時，跟著講師把一個成品做完、帶回家。</p>
           <a class="text-cta" href="#schedule">看四堂課與場次 ↓</a>
